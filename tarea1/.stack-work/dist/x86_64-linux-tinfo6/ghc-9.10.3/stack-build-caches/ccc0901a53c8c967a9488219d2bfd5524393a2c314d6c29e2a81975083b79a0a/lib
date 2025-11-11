@@ -1,0 +1,16 @@
+? /home/seijas/.stack/programs/x86_64-linux/ghc-tinfo6-9.10.3/lib/ghc-9.10.3/lib/x86_64-linux-ghc-9.10.3/rts-1.0.2/include/ghcversion.h
+: hash: 7590ea01e313d089c303211ba85b0e4454627be40dcb88be287ed32f7e97187f
+/home/seijas/Desktop/LabLenDeProI/tarea1/.stack-work/dist/x86_64-linux-tinfo6/ghc-9.10.3/build/autogen/Paths_tarea1.hs:
+  hash: 3a0cb4a08e5bd6a9ddde5760b0848b7f7400aa7908438d5bb39352a63d57f069
+/home/seijas/Desktop/LabLenDeProI/tarea1/.stack-work/dist/x86_64-linux-tinfo6/ghc-9.10.3/build/autogen/cabal_macros.h:
+  hash: 305d72862f210e2b2dcb133384a1d5f54be54bec5a1d3362cf638f3686b7eebd
+/home/seijas/Desktop/LabLenDeProI/tarea1/package.yaml:
+  hash: 4a9a8302c68df1d3e6e602bf27d6265bdd8205e74485757bb94a3c6371f646db
+/home/seijas/Desktop/LabLenDeProI/tarea1/src/Main.hs:
+  hash: d5f00f79c3f20ca8e3024216e45f14704c4b53015a4aa020d6067655bfcf0d72
+/home/seijas/Desktop/LabLenDeProI/tarea1/src/Tarea1.hs:
+  hash: e69ecb35326e80e8ec03acdd388ecded8cb879ee104dd1edd15d27e3aa3badb2
+/home/seijas/Desktop/LabLenDeProI/tarea1/tarea1.cabal:
+  hash: e265193850f370dabfe856ac118951858724a853ecfdd5b65e784c55de7d3b64
+/usr/include/stdc-predef.h:
+  hash: cb08cd5d4cc059a90833ac48a284d25016e8d56ded8ad4cd98d8ac59cc5053f3

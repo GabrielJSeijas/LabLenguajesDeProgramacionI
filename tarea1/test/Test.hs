@@ -18,6 +18,8 @@ testPalindromo :: Test
 testPalindromo = TestList
     [ "Palíndromo simple" ~: esPalindromo "oso" ~?= True
     , "Palíndromo con mayúsculas" ~: esPalindromo "AnitaLavaLaTina" ~?= True
+    , "Palíndromo con espacios" ~: esPalindromo "Aman a plan a canal Panama" ~?= False
+    , "Palíndromo con espacios" ~: esPalindromo "A a  " ~?= False
     , "No palíndromo" ~: esPalindromo "hola" ~?= False
     , "Cadena vacía" ~: esPalindromo "" ~?= True
     ]
